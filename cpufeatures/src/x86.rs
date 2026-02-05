@@ -116,6 +116,7 @@ __expand_check_macro! {
     ("avx", "xmm", 0, ecx, 28),
     ("rdrand", "", 0, ecx, 30),
 
+    ("fsrm", "", 0 , edx, 4),
     ("mmx", "", 0, edx, 23),
     ("sse", "", 0, edx, 25),
     ("sse2", "", 0, edx, 26),
@@ -123,6 +124,7 @@ __expand_check_macro! {
     ("sgx", "", 1, ebx, 2),
     ("bmi1", "", 1, ebx, 3),
     ("bmi2", "", 1, ebx, 8),
+    ("ermsb", "", 1, ebx, 9),
     ("avx2", "ymm", 1, ebx, 5, 0, ecx, 28),
     ("avx512f", "zmm", 1, ebx, 16),
     ("avx512dq", "zmm", 1, ebx, 17),
